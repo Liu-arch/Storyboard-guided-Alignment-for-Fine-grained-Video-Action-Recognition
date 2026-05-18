@@ -1,8 +1,10 @@
 # Storyboard-guided Alignment for Fine-grained Video Action Recognition
 
-This repository contains the project page and implementation resources for our NeurIPS 2025 paper:
+This repository contains the project page and implementation resources for our paper:
 
 **Storyboard-guided Alignment for Fine-grained Video Action Recognition**
+
+[[Paper]](https://arxiv.org/abs/2410.14238)
 
 ## Overview
 
